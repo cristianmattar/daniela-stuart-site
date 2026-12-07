@@ -417,24 +417,16 @@ cite { font-style: italic; }
 .material-featured h3 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
 .material-featured p:not(.service-tag) { max-width: 38em; font-size: 1.05rem; margin-bottom: 1.5rem; }
 
-.chakra-stack {
-  flex: none; width: clamp(120px, 16vw, 180px); aspect-ratio: 3 / 4;
-  background: var(--card); border-radius: 10px; padding: clamp(18px, 2.2vw, 28px) clamp(16px, 2vw, 24px);
-  display: flex; flex-direction: column; justify-content: space-between; align-items: center;
-  box-shadow: 0 18px 40px -22px rgba(58, 38, 64, 0.45);
+.material-cover {
+  flex: none; width: clamp(130px, 17vw, 200px); height: auto;
+  border-radius: 5.5% / 4.2%;
+  box-shadow: 0 22px 44px -22px rgba(58, 38, 64, 0.55);
 }
-.chakra-stack i { display: block; flex: none; height: 9px; border-radius: 999px; background: var(--c7); width: 34%; }
-.chakra-stack i:nth-child(2) { background: var(--c6); width: 45%; }
-.chakra-stack i:nth-child(3) { background: var(--c5); width: 56%; }
-.chakra-stack i:nth-child(4) { background: var(--c4); width: 67%; }
-.chakra-stack i:nth-child(5) { background: var(--c3); width: 78%; }
-.chakra-stack i:nth-child(6) { background: var(--c2); width: 89%; }
-.chakra-stack i:nth-child(7) { background: var(--c1); width: 100%; }
 
 /* AVIDA */
 .section-avida { background: var(--accent); color: #fff; text-align: center; }
 .avida-inner { max-width: 44rem; }
-.avida-mark { width: 54px; height: 54px; fill: #fff; margin: 0 auto 1.5rem; }
+.avida-logo { display: block; width: 112px; height: 112px; margin: 0 auto 1.75rem; border-radius: 24px; box-shadow: 0 18px 40px -20px rgba(0, 0, 0, 0.45); }
 .section-avida .eyebrow { color: rgba(255, 255, 255, 0.8); }
 .avida-lines {
   font-family: var(--serif); font-style: italic; font-weight: 400; font-variation-settings: "opsz" 24;
