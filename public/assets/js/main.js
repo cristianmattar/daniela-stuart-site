@@ -63,5 +63,20 @@
     items.forEach(function (item) { item.classList.add('is-in'); });
   }
 
+  // Vídeos do YouTube: o player só é carregado no clique.
+  document.querySelectorAll('[data-yt]').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      event.preventDefault();
+      var frame = document.createElement('iframe');
+      frame.className = 'yt-frame ' + (link.dataset.ytShape === 'vertical' ? 'is-vertical' : 'is-wide');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + link.dataset.yt + '?autoplay=1&rel=0';
+      frame.title = link.dataset.ytTitle;
+      frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      link.replaceWith(frame);
+      frame.focus();
+    });
+  });
+
   document.getElementById('ano').textContent = new Date().getFullYear();
 })();
