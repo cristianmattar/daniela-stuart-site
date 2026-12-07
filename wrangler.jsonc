@@ -1,0 +1,8 @@
+{
+  "name": "site",
+  "account_id": "7ff1614db9248cd2a4b912524d501f72",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
