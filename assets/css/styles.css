@@ -500,7 +500,14 @@ cite { font-style: italic; }
 .footer-contact svg { color: #F0957F; }
 .footer-col .btn { margin-top: 1.1rem; }
 .footer-bottom { border-top: 1px solid rgba(247, 242, 234, 0.14); padding-block: 1.25rem; font-size: 0.85rem; }
+.footer-bottom { display: flex; flex-direction: column; gap: 0.35rem; }
+@media (min-width: 1340px) {
+  .footer-bottom { flex-direction: row; align-items: baseline; justify-content: space-between; }
+}
 .footer-bottom p { margin: 0; }
+.credit { font-size: 0.72rem; }
+.credit a { color: rgba(247, 242, 234, 0.5); text-decoration: none; transition: color 0.2s; }
+.credit a:hover { color: var(--paper); }
 
 /* WhatsApp flutuante */
 .wa-float {
